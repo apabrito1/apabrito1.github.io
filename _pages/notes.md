@@ -1,5 +1,4 @@
 ---
-title: "Talks & Notes"
 permalink: /talks-and-notes/
 author_profile: true
 ---
