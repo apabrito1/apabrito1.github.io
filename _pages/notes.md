@@ -13,7 +13,7 @@ author_profile: true
 - "The Grothendieck-Riemann-Roch Theorem" at Student Algebra Seminar, Michigan State University (September 2025)
 
 
-# Notes
+<h1 class="notes-heading">Notes</h1>
 
 Here are some notes that I have written.
 
