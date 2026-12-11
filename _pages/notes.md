@@ -3,7 +3,7 @@ permalink: /talks-and-notes/
 author_profile: true
 ---
 
-## Talks
+# Talks
 
 - ["A leisurely Introduction to the theory of Stacks"](/pdfs/StacksTalk.pdf) at Student Algebra Seminar, Michigan State University (December 2026)   
 - "Valuations and Test Configurations in K-stability" at K-stability Seminar, Michigan State University (November 2026)
@@ -13,7 +13,7 @@ author_profile: true
 - "The Grothendieck-Riemann-Roch Theorem" at Student Algebra Seminar, Michigan State University (September 2025)
 
 
-## Notes
+# Notes
 
 Here are some notes that I have written.
 
