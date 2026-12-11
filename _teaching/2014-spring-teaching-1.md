@@ -8,7 +8,8 @@ redirect_from:
 ---
 
 
-
+* Spring 2027: MTH 132- Calculus I (Recitation Leader)
+* Fall 2026: MTH 234- Multivariable Calculus (Recitation Leader)
 * Summer 2026: MTH 235- Differential Equations (Recitation Leader)
 * Spring 2026: MTH 235 Differential Equations (Recitation Leader)
 * Fall 2025: MTH 133- Calculus II (Recitation Leader)
