@@ -48,28 +48,27 @@
   font-size: 14px;
   line-height: 1.5;
 }
-/* Homepage background */
+/* Full-screen homepage background */
 body.home-page {
-  background: url('/assets/images/home-background.jpg') center center / cover fixed no-repeat !important;
+  min-height: 100vh;
+  position: relative;
+  isolation: isolate;
+  background: transparent !important;
 }
 
-/* Make the main content transparent */
-body.home-page #main,
-body.home-page .page,
-body.home-page .sidebar {
-  background-color: transparent !important;
-}
+body.home-page::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
 
-/* Give the introduction a subtle translucent background */
+  background-image: url('/assets/images/home-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
 body.home-page .page__inner-wrap {
   background: rgba(255, 255, 255, 0.75);
   padding: 25px;
-  border-radius: 10px;
-}
-
-/* Slightly soften the profile sidebar */
-body.home-page .author__content {
-  background: rgba(255, 255, 255, 0.65);
-  padding: 15px;
   border-radius: 10px;
 }
