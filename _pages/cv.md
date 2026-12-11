@@ -15,6 +15,8 @@ Education
 * M.Math., Indian Statistical Institute, Bangalore, 2023
 * B.Sc. (Hons), Visva-Bharati, Santiniketan, 2021
 
+Full CV available upon request.
+
 
 
   
