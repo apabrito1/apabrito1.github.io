@@ -23,7 +23,7 @@ repository               : "apabrito1/apabrito1.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "/assets/images/websiteDP.jpeg"
   name             : "Apabrito"
   pronouns         : # example: "she/her"  
   bio              : "Graduate Student in Mathematics"
