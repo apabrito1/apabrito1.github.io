@@ -48,17 +48,16 @@
   font-size: 14px;
   line-height: 1.5;
 }
-/* Full-page homepage background */
-body.home-page {
+/* Full website background */
+body.site-background {
   min-height: 100vh;
   background: transparent !important;
 }
 
-body.home-page::before {
+body.site-background::before {
   content: "";
   position: fixed;
-  top: 0;
-  left: 0;
+  inset: 0;
   width: 100%;
   height: 100%;
   z-index: 0;
@@ -70,14 +69,14 @@ body.home-page::before {
   background-repeat: no-repeat;
 }
 
-/* Keep website content above the background */
-body.home-page > * {
+/* Keep all website content above the background */
+body.site-background > * {
   position: relative;
   z-index: 1;
 }
 
-/* Introduction background */
-body.home-page .page__inner-wrap {
+/* Main content panel */
+body.site-background .page__inner-wrap {
   background: rgba(255, 255, 255, 0.75);
   padding: 25px;
   border-radius: 10px;
