@@ -48,3 +48,10 @@
   font-size: 14px;
   line-height: 1.5;
 }
+body.home-page {
+  background-image: url('/assets/images/home-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
