@@ -48,10 +48,13 @@
   font-size: 14px;
   line-height: 1.5;
 }
+/* Homepage background image */
 body.home-page {
-  background-image: url('/assets/images/home-background.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+  background: url('/assets/images/home-background.jpg') center center / cover fixed no-repeat !important;
+}
+
+body.home-page #main,
+body.home-page .initial-content,
+body.home-page .page {
+  background: transparent !important;
 }
