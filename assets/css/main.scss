@@ -44,12 +44,26 @@
 .notes-heading {
   margin-top: 55px;
 }
+/* Background image across the entire website */
+html {
+  background-color: transparent;
+}
 
-/* Background image across the website */
 body.site-background {
-  background-image: url('/assets/images/home-background.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
+  background-image: url('/assets/images/home-background.jpg') !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+  background-color: transparent !important;
+}
+
+/* Remove white backgrounds from content containers */
+body.site-background #main,
+body.site-background .initial-content,
+body.site-background .page,
+body.site-background .archive,
+body.site-background .page__inner-wrap,
+body.site-background .page__content {
+  background-color: transparent !important;
 }
