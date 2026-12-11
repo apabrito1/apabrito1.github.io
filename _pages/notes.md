@@ -1,6 +1,6 @@
 ---
-title: "Notes"
-permalink: /notes/
+title: "Talks & Notes"
+permalink: /talks-and-notes/
 author_profile: true
 ---
 
