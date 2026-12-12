@@ -67,3 +67,9 @@ body.site-background .page__inner-wrap,
 body.site-background .page__content {
   background-color: transparent !important;
 }
+.author__avatar img {
+  border-radius: 50% !important;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
