@@ -11,19 +11,16 @@ layout: compress
     {% include head/custom.html %}
 
     <style>
-    /* Upper navigation bar */
-.masthead {
-    padding-top: 0px !important;
-    padding-bottom: 0px !important;
-}
+    
+/* Keep upper navigation unchanged */
 
-.masthead__inner-wrap {
-    padding-top: 5px !important;
-    padding-bottom: 5px !important;
-}
-
-/* Lower footer bar */
+/* Reduce lower footer height */
 .page__footer {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.page__footer footer {
     padding-top: 5px !important;
     padding-bottom: 5px !important;
 }
