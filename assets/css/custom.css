@@ -1,9 +1,17 @@
-/* Main website typography */
-body {
-    font-family: Georgia, serif !important;
-}
+/* One consistent font throughout the website */
 
-/* Main content */
-.page__content {
+body,
+h1, h2, h3, h4, h5, h6,
+.masthead,
+.masthead a,
+.greedy-nav,
+.greedy-nav a,
+.page__content,
+.page__title,
+.archive__item-title,
+.author__name,
+.author__bio,
+.author__content,
+nav {
     font-family: Georgia, serif !important;
 }
