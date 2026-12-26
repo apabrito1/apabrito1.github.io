@@ -1,1 +1,9 @@
+/* Main website typography */
+body {
+    font-family: Georgia, serif !important;
+}
 
+/* Main content */
+.page__content {
+    font-family: Georgia, serif !important;
+}
