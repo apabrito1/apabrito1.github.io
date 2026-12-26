@@ -1,16 +1,53 @@
 
+/* =========================================
+   WEBSITE TYPOGRAPHY
+   Font: EB Garamond
+   ========================================= */
+
+/* Main font throughout the website */
 body,
 h1, h2, h3, h4, h5, h6,
-.masthead,
-.masthead a,
-.greedy-nav,
-.greedy-nav a,
+p,
+li,
+a,
+span,
 .page__content,
 .page__title,
 .archive__item-title,
 .author__name,
 .author__bio,
 .author__content,
-nav {
-    font-family: Garamond, "EB Garamond", serif !important;
+.author__urls,
+nav,
+button,
+input,
+textarea {
+    font-family: "EB Garamond", Garamond, serif !important;
+}
+
+
+/* =========================================
+   HEADER AND NAVIGATION BAR
+   ========================================= */
+
+.masthead,
+.masthead *,
+.masthead__inner-wrap,
+.masthead__menu,
+.masthead__menu-item,
+.greedy-nav,
+.greedy-nav *,
+.site-title,
+.site-subtitle {
+    font-family: "EB Garamond", Garamond, serif !important;
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.page__footer,
+.page__footer * {
+    font-family: "EB Garamond", Garamond, serif !important;
 }
